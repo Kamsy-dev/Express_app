@@ -1,0 +1,474 @@
+/* --- GLOBAL STYLES & DARK MODE BASE --- */
+:root {
+  --primary-color: #00bcd4; /* Cyan/Teal for highlights */
+  --background-color: #121212; /* Deep Black/Dark Gray */
+  --text-color: #f0f0f0; /* Light text */
+  --secondary-color: #333333; /* For containers */
+  --font-family: "Poppins", sans-serif;
+}
+
+.index {
+  font-family: var(--font-family);
+  margin: 0;
+  padding: 0;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow-x: hidden;
+  text-align: center;
+}
+
+/* --- HEADER & NAVIGATION (The WOW Factor) --- */
+.index header {
+  width: 100%;
+  padding: 20px 0;
+  position: fixed; /* Fixed navigation bar */
+  top: 0;
+  z-index: 100;
+  background: rgba(18, 18, 18, 0.95); /* Slightly transparent background */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  animation: fadeInDown 1s ease-out;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+}
+
+nav a {
+  margin: 0 20px;
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 700;
+  font-size: 1em;
+  padding: 8px 15px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+/* Call-to-Action button styling for Sign Up */
+nav a:nth-child(3) {
+  background-color: var(--primary-color);
+  color: var(--background-color);
+  font-weight: 900;
+  box-shadow: 0 0 15px var(--primary-color);
+}
+
+nav a:hover {
+  color: var(--primary-color);
+  text-decoration: none;
+  transform: scale(1.05);
+}
+
+/* --- HERO SECTION --- */
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 150px 20px 80px;
+  max-width: 900px;
+  text-align: center;
+}
+
+.hero-section h1 {
+  font-size: 4em;
+  font-weight: 900;
+  margin: 0 0 10px;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  /* Gradient Text Effect */
+  background: linear-gradient(45deg, #e91e63, var(--primary-color));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: textGlow 2s infinite alternate;
+}
+
+.hero-section p {
+  font-size: 1.5em;
+  color: #b0b0b0;
+  margin-bottom: 40px;
+  animation: fadeInUp 1.5s ease-out 0.5s both;
+}
+
+/* --- MAIN CTA BUTTON --- */
+.cta-button {
+  padding: 15px 35px;
+  background-color: #e91e63; /* Accent color */
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 1.2em;
+  box-shadow: 0 8px 15px rgba(233, 30, 99, 0.4);
+  transition: all 0.4s ease;
+  text-transform: uppercase;
+}
+
+.cta-button:hover {
+  background-color: #d81b60;
+  box-shadow: 0 12px 20px rgba(233, 30, 99, 0.6);
+  transform: translateY(-3px);
+}
+
+/* --- ANIMATIONS --- */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes textGlow {
+  from {
+    text-shadow: 0 0 5px rgba(0, 188, 212, 0.4);
+  }
+  to {
+    text-shadow: 0 0 15px rgba(233, 30, 99, 0.8),
+      0 0 10px rgba(0, 188, 212, 0.6);
+  }
+}
+
+/* about */
+/* --- GLOBAL STYLES & COLOR SCHEME --- */
+:root {
+  --primary-color: #e91e63; /* Deep Pink/Red for strong emphasis */
+  --accent-color: #00bcd4; /* Cyan for subtle highlights */
+  --background-color: #f0f2f5; /* Light background for 'About' contrast */
+  --container-color: #ffffff;
+  --text-color: #1a1a1a;
+  --font-family: "Poppins", sans-serif;
+}
+
+.about {
+  font-family: var(--font-family);
+  margin: 0;
+  padding: 50px 20px;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  text-align: center; /* Center the container */
+}
+
+/* --- CONTAINER & STYLING --- */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: var(--container-color);
+  padding: 40px 60px;
+  border-radius: 18px; /* Softer rounded edges */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); /* Prominent shadow */
+  text-align: left; /* Align content inside the container left */
+  transition: transform 0.3s ease;
+}
+
+/* Subtle lift on hover */
+.container:hover {
+  transform: translateY(-3px);
+}
+
+/* --- HEADINGS --- */
+.about h1 {
+  color: var(--primary-color);
+  font-size: 2.5em;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 4px solid var(--accent-color); /* Thicker, accent-colored underline */
+}
+
+.about h2 {
+  color: var(--primary-color);
+  font-size: 1.8em;
+  font-weight: 700;
+  margin-top: 40px;
+  margin-bottom: 15px;
+  border-left: 5px solid var(--accent-color); /* Sidebar accent */
+  padding-left: 15px;
+}
+
+.about p {
+  line-height: 1.7;
+  margin-bottom: 25px;
+  font-size: 1.05em;
+  font-weight: 300;
+}
+
+/* Highlight the key introductory paragraph */
+.intro-mission {
+  font-style: italic;
+  font-weight: 400;
+  color: #555;
+  padding: 15px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  border-left: 4px solid var(--primary-color);
+}
+
+/* --- BACK LINK (CTA) --- */
+.back-link {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 25px;
+  background-color: var(--accent-color);
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 188, 212, 0.3);
+}
+
+.back-link:hover {
+  background-color: #00a4b8;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 188, 212, 0.5);
+}
+/* signup */
+
+/* --- GLOBAL STYLES & BACKGROUND --- */
+:root {
+  --primary-color: #007bff; /* Bright Blue */
+  --accent-color: #28a745; /* Green Accent for Success */
+  --background-color: #e9ecef;
+  --text-color: #333;
+  --font-family: "Roboto", sans-serif;
+}
+
+.signup {
+  font-family: var(--font-family);
+  margin: 0;
+  display: flex; /* Use Flexbox to center content vertically and horizontally */
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    var(--background-color) 0%,
+    #d8e1e7 100%
+  ); /* Subtle gradient background */
+  color: var(--text-color);
+}
+
+/* --- FORM CONTAINER (The Card) --- */
+.form-container {
+  max-width: 420px;
+  width: 90%; /* Responsive width */
+  background: white;
+  padding: 40px;
+  border-radius: 15px; /* Softer rounded corners */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2); /* Deeper, more noticeable shadow */
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+/* Subtle lift on hover */
+.form-container:hover {
+  transform: translateY(-5px);
+}
+
+.signup h1 {
+  text-align: center;
+  color: var(--primary-color);
+  margin-bottom: 30px;
+  font-weight: 700;
+  font-size: 2em;
+}
+
+/* --- FORM ELEMENTS --- */
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 400; /* Lighter weight for cleaner look */
+  color: #555;
+  font-size: 0.9em;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px; /* Slightly more rounded */
+  box-sizing: border-box;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Focus State Effect */
+input:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+  outline: none;
+}
+
+/* --- BUTTON STYLING --- */
+.signup button {
+  width: 100%;
+  padding: 14px;
+  background-color: var(--accent-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1em;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.1s;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.signup button:hover {
+  background-color: #1f8a37;
+}
+
+.signup button:active {
+  transform: scale(0.99); /* Click effect */
+}
+
+/* --- LOGIN LINK --- */
+.login-link {
+  text-align: center;
+  margin-top: 25px;
+  display: block;
+  font-size: 0.9em;
+}
+
+.login-link a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 700;
+  transition: color 0.3s;
+}
+
+.login-link a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+/* notfound */
+/* --- GLOBAL STYLES & DARK MODE BASE --- */
+:root {
+  --error-color: #e91e63; /* Deep Pink/Red for the warning */
+  --primary-color: #00bcd4; /* Cyan/Teal for navigation */
+  --background-color: #1a1a2e; /* Dark Blue/Purple background */
+  --container-color: #2c2c44; /* Slightly lighter container */
+  --text-color: #f0f0f0;
+  --font-family: "Poppins", sans-serif;
+}
+
+.notfound {
+  font-family: var(--font-family);
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  text-align: center;
+}
+
+/* --- CONTAINER (The Error Card) --- */
+.container {
+  max-width: 600px;
+  width: 90%;
+  background: var(--container-color);
+  padding: 50px 30px;
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+  animation: fadeIn 1.5s ease-out;
+  border: 1px solid rgba(255, 255, 255, 0.1); /* Subtle border glow */
+}
+
+/* --- ERROR CODE (The Highlight) --- */
+.notfound h1 {
+  font-size: 8em; /* Much larger number */
+  font-weight: 900;
+  margin: 0 0 5px;
+  color: var(--error-color);
+  /* Subtle shadow to make the number pop */
+  text-shadow: 0 0 15px rgba(233, 30, 99, 0.5);
+  animation: pulse 2s infinite alternate;
+}
+
+.notfound h2 {
+  font-size: 1.8em;
+  color: var(--text-color);
+  margin-top: 0;
+  margin-bottom: 25px;
+  font-weight: 300;
+}
+
+.notfound p {
+  margin-bottom: 30px;
+  line-height: 1.8;
+  color: #b0b0b0;
+}
+
+/* --- NAVIGATION LINKS --- */
+.nav-links {
+  margin-top: 30px;
+}
+
+.nav-links a {
+  display: inline-block;
+  margin: 0 10px;
+  padding: 12px 25px;
+  background-color: var(--primary-color);
+  color: var(--background-color);
+  text-decoration: none;
+  border-radius: 50px; /* Pill-shaped buttons */
+  font-weight: 700;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 188, 212, 0.4);
+}
+
+.nav-links a:hover {
+  background-color: #00a4b8;
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 20px rgba(0, 188, 212, 0.6);
+}
+
+/* --- KEYFRAMES FOR ANIMATION --- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  from {
+    opacity: 0.8;
+  }
+  to {
+    opacity: 1;
+  }
+}
